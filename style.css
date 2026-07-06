@@ -1,0 +1,106 @@
+/* Reset Style */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+
+/* Common Style */
+.common-btn{
+    background-color: #fd6e0a;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 32px;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+.outline-btn{
+    background-color: white;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 32px;
+    color: #fd6e0a;
+    border-radius: 12px;
+    border: 1px solid #fd6e0a;
+    cursor: pointer;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+.logo{
+    font-weight: bold;
+    font-size: 32px;
+}
+.logo-m{
+    color: #fd6e0a;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+}
+
+
+/* Hero Section Style */
+.hero-parent-root{
+    background: #fff8f3;
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-left-p1{
+    font-size: 28px;
+    font-weight: 600;
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+.hero-left-btn{
+    margin-top: 12px;
+}
+
+
+/* About Section Style */
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px autp;
+    border-radius: 10px;
+    padding: 75px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 10px 0;
+
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.about-box-parent .box{
+    background-color: #ffefe3;
+    padding: 15px;
+    border-radius: 5px;
+}
